@@ -5,8 +5,6 @@
 
 ### 📚 Trilha de estudos
 
-> Cada curso abre o certificado em PDF. Todos pela [Data Science Academy](https://www.datascienceacademy.com.br).
-
 | Curso | Descrição | Ano | Carga horária |
 |:--|:--|:--:|--:|
 | 🧭 **Fundamentos** | | | |
