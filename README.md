@@ -27,6 +27,7 @@
 | RPA com Automation Anywhere | 2026 | 88 h | <a href="data_courses/2026%20-%20RPA%20com%20Automation%20Anywhere%20-%2088%20horas.pdf"><img src="assets/icon-pdf.svg" alt="Certificado em PDF: RPA com Automation Anywhere" title="Abrir certificado" width="20"></a> |
 | Administração de Sistema Operacional Linux com Docker e Kubernetes | 2026 | 32 h | <a href="data_courses/2026%20-%20Administra%C3%A7%C3%A3o%20de%20Sistema%20Operacional%20Linux%20com%20Docker%20e%20Kubernetes%20-%2032%20horas.pdf"><img src="assets/icon-pdf.svg" alt="Certificado em PDF: Administração de Sistema Operacional Linux com Docker e Kubernetes" title="Abrir certificado" width="20"></a> |
 
+<br />
 
 > ![image](https://github.com/yullano-90/yullano-90/assets/166453436/8c4f65e0-c552-458c-9bf6-22fed5305c63)
 ---
