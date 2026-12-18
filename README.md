@@ -8,7 +8,7 @@
 ### 📚 Trilha de estudos
 
 | Curso | Carga horária | Certificado |
-|:--|--:|:--:|
+|:--|:--:|:--:|
 | 📅 **2018** | | |
 | Big Data Fundamentos 2.0 | 8 h | <a href="data_courses/2018%20-%20Big%20Data%20Fundamentos%202.0.pdf"><img src="assets/icon-pdf.svg" alt="Certificado em PDF: Big Data Fundamentos 2.0" title="Abrir certificado" width="20"></a> |
 | Introdução à Ciência de Dados 2.0 | 8 h | <a href="data_courses/2018%20-%20Data%20Science%20Fundamentos%202.0.pdf"><img src="assets/icon-pdf.svg" alt="Certificado em PDF: Introdução à Ciência de Dados 2.0" title="Abrir certificado" width="20"></a> |
@@ -27,6 +27,7 @@
 | 📅 **2026** | | |
 | RPA com Automation Anywhere | 88 h | <a href="data_courses/2026%20-%20RPA%20com%20Automation%20Anywhere%20-%2088%20horas.pdf"><img src="assets/icon-pdf.svg" alt="Certificado em PDF: RPA com Automation Anywhere" title="Abrir certificado" width="20"></a> |
 | Administração de Sistema Operacional Linux com Docker e Kubernetes | 32 h | <a href="data_courses/2026%20-%20Administra%C3%A7%C3%A3o%20de%20Sistema%20Operacional%20Linux%20com%20Docker%20e%20Kubernetes%20-%2032%20horas.pdf"><img src="assets/icon-pdf.svg" alt="Certificado em PDF: Administração de Sistema Operacional Linux com Docker e Kubernetes" title="Abrir certificado" width="20"></a> |
+| **Total** | **800 h** | **13 certificados** |
 
 <br />
 
